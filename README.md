@@ -96,7 +96,7 @@ hobbies: ["Calisthenics", "Bachata", "Football", "Investing"]
 </h2>
 <br />
 
-<p align="center">⏰ Updated on Saturday, 12 December at 22:53 CET </p>
+<p align="center">⏰ Updated on Sunday, 13 December at 13:50 CET </p>
 <br />
 <p align="center">
 <img src="https://github.com/jaymgonzalez/jaymgonzalez/actions/workflows/main.yml/badge.svg" /></p>
