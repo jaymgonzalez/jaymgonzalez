@@ -92,11 +92,11 @@ hobbies: ["Calisthenics", "Bachata", "Football", "Investing"]
 
 <h2 align="center">📊 Some other stats</h2>
 
-<h2 align="center">⏳ Year progress { ████████████████████████████▁▁ } 97 % 
+<h2 align="center">⏳ Year progress { █████████████████████████████▁ } 97 % 
 </h2>
 <br />
 
-<p align="center">⏰ Updated on Saturday, 19 December at 17:49 CET </p>
+<p align="center">⏰ Updated on Saturday, 19 December at 22:03 CET </p>
 <br />
 <p align="center">
 <img src="https://github.com/jaymgonzalez/jaymgonzalez/actions/workflows/main.yml/badge.svg" /></p>
